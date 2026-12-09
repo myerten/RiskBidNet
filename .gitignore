@@ -1,0 +1,41 @@
+# Data, checkpoints and run outputs (kept on Google Drive, not in git)
+data/
+risk_bidnet_data/
+ckpt*/
+outputs*/
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+*.parquet
+*.feather
+*.h5
+*.csv
+*.zip
+*.rar
+
+# IEEE Access template fonts and personal assets (licensed / not for redistribution)
+*.pfb
+*.tfm
+*.map
+*.fd
+author*.png
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.DS_Store
+Thumbs.db

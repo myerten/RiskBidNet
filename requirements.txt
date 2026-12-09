@@ -1,0 +1,10 @@
+# Tested on Google Colab (Python 3, GPU runtime). Versions are not pinned.
+numpy
+pandas
+scipy
+scikit-learn
+torch
+cvxpy
+highspy
+matplotlib
+joblib
